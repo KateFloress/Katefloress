@@ -17,7 +17,7 @@ Apasionada por el desarrollo de software, las bases de datos y la creación de s
 
 ### 📫 Contacto
 
-* 💼 **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* 💼 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/katherine-flores19/)
 
 
 
