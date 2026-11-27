@@ -5,5 +5,6 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** apasionada po
 #### Tecnologías y herramientas que utilizo
 * **Lenguajes:** Java, SQL, Python, HTML/CSS
 * **Bases de datos:** MySQL, MariaDB (JDBC)
-* **Herramientas:** IntelliJ IDEA, Git & GitHub, Maven, XAMPP
+* **Herramientas:** IntelliJ IDEA, Eclipse IDE, Java Swing, Git & GitHub, Maven, XAMPP
+
 
